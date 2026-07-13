@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying course report."
+title: "Sim2Real-DR Benchmark"
+type: software
+authors:
+  - family-names: Pepe
+    given-names: Giovanni
+  - family-names: Panzarella
+    given-names: Daniele
+version: 1.0.0
+date-released: 2026-01-28
+repository-code: "https://github.com/Giannipe/project"
+abstract: >-
+  A controlled MuJoCo benchmark comparing fixed, curriculum-based,
+  performance-adaptive, and entropy-based domain randomization strategies
+  for zero-shot robustness under dynamics mismatch.
+preferred-citation:
+  type: report
+  title: "Benchmarking Domain Randomization Strategies for Sim-to-Real Transfer"
+  authors:
+    - family-names: Pepe
+      given-names: Giovanni
+    - family-names: Panzarella
+      given-names: Daniele
+  year: 2026

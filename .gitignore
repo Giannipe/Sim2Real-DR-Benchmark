@@ -1,0 +1,36 @@
+# Local source archive retained during repository cleanup
+/project-extension-panzarella_pepe/
+
+# Generated experiment artifacts
+/runs/
+/wandb/
+/tensorboard/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local configuration
+/.venv/
+/venv/
+/env/
+.env
+.env.*
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
